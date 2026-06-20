@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 20px 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.RED {
+    color: red;
+}
+
+.hero {
+    height: 500px;
+    background-image:  url('images.jfif');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 50px;
+    margin-top: 60px;
+}
+
+.btn-breaking {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-bottom: 180px;
+    margin-right: 200px;
+    font-weight: bold;
+}
+
+.heading {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    width: 90%; /* 100% ki jagah 90% rakhein */
+    margin: 0 auto; 
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 50px 0;
+    padding: 10px;
+    background: white;
+}
+img {
+    width: 250px;
+    padding-right: 10px;
+}
+.footer1 {
+    height: 200px;
+    width: 1000px;
+    margin: 90px;
+    margin-bottom: 60px;
+    padding: 50px;
+    background: whitesmoke;
+}
+.footer {
+    height: 50px;
+    width: 100%;
+    background: #000;
+    color: white;
+    text-align: center;
+}
+p {
+    padding: 10px;
+}
+.button {
+    position: fixed;
+    padding-bottom: 10px;
+    padding-right: 10px;
+}
+.whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 28px;
+    font-size: 50px;
+    background: #25d366;
+    color: white; /* WhatsApp ka color */
+    z-index: 1000;
+    cursor: pointer;
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    padding-left: 7px;
+    padding-top: 3px;
+}
+.box a{
+    display: flex;
+    text-decoration: none;
+    color: black;
+}
+.ham{
+    color: white;
+}
+/* Mobile devices ke liye (screen size 768px se kam) */
+@media (max-width: 768px) {
+    
+    /* Navbar ko stack kar dein ya menu items chote kar dein */
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    /* Hero section ki height kam kar dein */
+    .hero {
+        height: 300px;
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 24px;
+    }
+
+    /* Cards ko center aur adjust karein */
+    .box {
+        flex-direction: column; /* Mobile par image upar aur text neeche aa jayega */
+        text-align: center;
+        height: auto;
+    }
+
+    .box img {
+        margin-bottom: 10px;
+    }
+
+    /* Footer ki width adjust karein */
+    .footer1 {
+        width: 95%;
+        margin: 20px auto;
+    }
+}
